@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="True">
+    <ui:VisualElement style="padding: 10px;">
+        <ui:Label text="AI UI Generator" style="font-size: 20px; -unity-font-style: bold; margin-bottom: 10px;" />
+
+        <ui:DropdownField label="AI Provider" name="provider-dropdown" choices="OpenAI,Gemini" index="0" />
+
+        <ui:DropdownField label="Architecture Mode" name="mode-dropdown" choices="Auto,MVP,MVVM,Custom" index="0" />
+
+        <ui:VisualElement name="custom-context-container" style="display: none; margin-top: 5px;">
+            <ui:Label text="Reference Code:" />
+            <ui:TextField name="custom-context-field" multiline="true" style="height: 100px;" />
+        </ui:VisualElement>
+
+        <ui:TextField label="Module Name" name="module-name-field" text="NewUIModule" />
+
+        <ui:Label text="Description / Prompt:" style="margin-top: 10px;" />
+        <ui:TextField name="prompt-field" multiline="true" style="height: 80px;" />
+
+        <ui:Button text="Generate UI Module" name="generate-btn" style="height: 40px; margin-top: 10px; background-color: #4CAF50; color: white;" />
+
+        <ui:Label name="status-label" text="Ready" style="margin-top: 5px; color: gray;" />
+    </ui:VisualElement>
+</ui:UXML>

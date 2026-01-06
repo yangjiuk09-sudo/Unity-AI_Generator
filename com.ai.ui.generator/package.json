@@ -1,0 +1,10 @@
+{
+  "name": "com.ai.ui.generator",
+  "version": "1.0.0",
+  "displayName": "AI UI Generator",
+  "description": "Generates UI Toolkit modules using AI (OpenAI & Gemini).",
+  "unity": "2021.3",
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.0.2"
+  }
+}
